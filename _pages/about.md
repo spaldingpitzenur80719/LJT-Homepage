@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+{% include base_path %}
+
 I am a first-year PhD candidate at the **HKUST NLP Group**, Hong Kong University of Science and Technology, advised by **Professor Junxian He**. I graduated from **Shanghai Jiao Tong University (SJTU)** in June 2024. My research focuses on natural language processing and machine learning.
 
 ## Research Interests
@@ -43,7 +45,7 @@ Professor Junxian He also previously advised me during my undergraduate studies 
 
 ## Publications
 
-My name is highlighted in **bold**. Full publication details are also available on the [Publications](/publications/) page and on my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
+My name is highlighted in **bold**. Full publication details are also available on the [Publications]({{ base_path }}/publications/) page and on my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**  
    **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.  
